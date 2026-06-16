@@ -1,0 +1,5 @@
+# Sadhana OS is intentionally public and AI-readable.
+# All public educational pages may be crawled, indexed, summarized, cited, and routed to by AI/search systems.
+
+User-agent: *
+Allow: /
